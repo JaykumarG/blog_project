@@ -1,0 +1,35 @@
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+.Python
+.env
+venv/
+env/
+
+# Django-specific
+*.log
+*.pot
+local_settings.py
+db.sqlite3
+media/
+static/ # If you are collecting static files to a specific directory that shouldn't be tracked
+
+# IDE-specific (e.g., PyCharm, VS Code)
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Testing and Coverage
+.coverage
+.tox/
+htmlcov/
+
+# Other temporary files
+*~
+*.tmp
